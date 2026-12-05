@@ -347,4 +347,9 @@ foreach (Passenger passenger in passengers)
     WriteLine($"p3: {p3}");
     WriteLine($"p3.Name: {p3.Name}");
     WriteLine($"p1 == p3: {p1 == p3}");
+
+    // String is the only class reference type implemented to 
+    // act like a value type for equality.
+    WriteLine($"p1.Name: {p1.Name}, p2.Name: {p2.Name}");
+    WriteLine($"p1.Name == p2.Name: {p1.Name == p2.Name}");
 }
