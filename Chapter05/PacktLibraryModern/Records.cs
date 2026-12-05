@@ -12,3 +12,7 @@ public record ImmutableVehicle
     public string? Color { get; set; }
     public string? Brand { get; set; }
 }
+
+// Simpler syntax to define a record that auto-generates the properties,
+// constructor, and deconstruct method.
+public record ImmutableAnimal(string Name, string Species);
